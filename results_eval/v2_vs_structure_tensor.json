@@ -1,0 +1,7 @@
+{
+ "images": 600,
+ "pixels": 5197318,
+ "median_diff_deg": 1.9724856796967576,
+ "p90_diff_deg": 5.148581817493872,
+ "check_under_3deg": true
+}

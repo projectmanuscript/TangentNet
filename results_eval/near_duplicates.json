@@ -1,0 +1,277 @@
+{
+ "count": 45,
+ "pairs": [
+  {
+   "test": "test_100_D",
+   "train": "train_2_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_105_G",
+   "train": "train_462_N",
+   "hamming": 2
+  },
+  {
+   "test": "test_106_G",
+   "train": "train_101_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_107_G",
+   "train": "train_466_N",
+   "hamming": 0
+  },
+  {
+   "test": "test_115_G",
+   "train": "train_562_N",
+   "hamming": 4
+  },
+  {
+   "test": "test_117_G",
+   "train": "train_529_N",
+   "hamming": 2
+  },
+  {
+   "test": "test_118_G",
+   "train": "train_466_N",
+   "hamming": 2
+  },
+  {
+   "test": "test_125_G",
+   "train": "train_420_G",
+   "hamming": 4
+  },
+  {
+   "test": "test_130_G",
+   "train": "train_150_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_131_G",
+   "train": "train_150_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_139_G",
+   "train": "train_157_D",
+   "hamming": 4
+  },
+  {
+   "test": "test_142_G",
+   "train": "train_209_D",
+   "hamming": 4
+  },
+  {
+   "test": "test_143_G",
+   "train": "train_575_N",
+   "hamming": 4
+  },
+  {
+   "test": "test_14_A",
+   "train": "train_430_G",
+   "hamming": 4
+  },
+  {
+   "test": "test_156_N",
+   "train": "train_476_N",
+   "hamming": 4
+  },
+  {
+   "test": "test_15_A",
+   "train": "train_430_G",
+   "hamming": 4
+  },
+  {
+   "test": "test_161_N",
+   "train": "train_227_D",
+   "hamming": 4
+  },
+  {
+   "test": "test_162_N",
+   "train": "train_19_A",
+   "hamming": 4
+  },
+  {
+   "test": "test_167_N",
+   "train": "train_11_A",
+   "hamming": 4
+  },
+  {
+   "test": "test_170_N",
+   "train": "train_150_A",
+   "hamming": 4
+  },
+  {
+   "test": "test_172_N",
+   "train": "train_454_N",
+   "hamming": 2
+  },
+  {
+   "test": "test_174_N",
+   "train": "train_166_D",
+   "hamming": 4
+  },
+  {
+   "test": "test_181_N",
+   "train": "train_468_N",
+   "hamming": 2
+  },
+  {
+   "test": "test_182_N",
+   "train": "train_329_G",
+   "hamming": 4
+  },
+  {
+   "test": "test_183_N",
+   "train": "train_420_G",
+   "hamming": 2
+  },
+  {
+   "test": "test_193_N",
+   "train": "train_473_N",
+   "hamming": 4
+  },
+  {
+   "test": "test_2_A",
+   "train": "train_160_D",
+   "hamming": 0
+  },
+  {
+   "test": "test_31_A",
+   "train": "train_150_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_32_A",
+   "train": "train_11_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_48_A",
+   "train": "train_11_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_54_D",
+   "train": "train_528_N",
+   "hamming": 2
+  },
+  {
+   "test": "test_56_D",
+   "train": "train_150_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_71_D",
+   "train": "train_48_A",
+   "hamming": 4
+  },
+  {
+   "test": "test_73_D",
+   "train": "train_150_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_74_D",
+   "train": "train_192_D",
+   "hamming": 4
+  },
+  {
+   "test": "test_78_D",
+   "train": "train_160_D",
+   "hamming": 2
+  },
+  {
+   "test": "test_80_D",
+   "train": "train_465_N",
+   "hamming": 4
+  },
+  {
+   "test": "test_82_D",
+   "train": "train_150_A",
+   "hamming": 2
+  },
+  {
+   "test": "test_86_D",
+   "train": "train_507_N",
+   "hamming": 2
+  },
+  {
+   "test": "test_88_D",
+   "train": "train_315_G",
+   "hamming": 4
+  },
+  {
+   "test": "test_89_D",
+   "train": "train_553_N",
+   "hamming": 4
+  },
+  {
+   "test": "test_8_A",
+   "train": "train_101_A",
+   "hamming": 4
+  },
+  {
+   "test": "test_90_D",
+   "train": "train_48_A",
+   "hamming": 4
+  },
+  {
+   "test": "test_92_D",
+   "train": "train_586_N",
+   "hamming": 4
+  },
+  {
+   "test": "test_93_D",
+   "train": "train_11_A",
+   "hamming": 4
+  }
+ ],
+ "exclude_test_ids": [
+  "test_100_D",
+  "test_105_G",
+  "test_106_G",
+  "test_107_G",
+  "test_115_G",
+  "test_117_G",
+  "test_118_G",
+  "test_125_G",
+  "test_130_G",
+  "test_131_G",
+  "test_139_G",
+  "test_142_G",
+  "test_143_G",
+  "test_14_A",
+  "test_156_N",
+  "test_15_A",
+  "test_161_N",
+  "test_162_N",
+  "test_167_N",
+  "test_170_N",
+  "test_172_N",
+  "test_174_N",
+  "test_181_N",
+  "test_182_N",
+  "test_183_N",
+  "test_193_N",
+  "test_2_A",
+  "test_31_A",
+  "test_32_A",
+  "test_48_A",
+  "test_54_D",
+  "test_56_D",
+  "test_71_D",
+  "test_73_D",
+  "test_74_D",
+  "test_78_D",
+  "test_80_D",
+  "test_82_D",
+  "test_86_D",
+  "test_88_D",
+  "test_89_D",
+  "test_8_A",
+  "test_90_D",
+  "test_92_D",
+  "test_93_D"
+ ]
+}

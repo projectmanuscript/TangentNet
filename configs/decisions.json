@@ -1,0 +1,44 @@
+{
+ "gate2": {
+  "F1": 0.9280128927498514,
+  "verdict": "continue"
+ },
+ "infer_mode": {
+  "mode": "whole",
+  "dF1_points": 0.009320881386776225,
+  "dclDice_points": 0.0167154590475449
+ },
+ "short_training": {
+  "iters": 20000,
+  "dF1": 0.6208408991213887,
+  "dclDice": 0.4165259097277163
+ },
+ "gate3": {
+  "pass_": false,
+  "c1": false,
+  "c2": false,
+  "c3": false,
+  "c4": true,
+  "metric": "betti0_err",
+  "a6_ratio": 1.2
+ },
+ "gate3_fallback": {
+  "pass_": false,
+  "c1": false,
+  "c2": false,
+  "c3": false,
+  "c4": true,
+  "metric": "betti0_err",
+  "a6_ratio": 1.2,
+  "replace": false
+ },
+ "a11": {
+  "run": true
+ },
+ "extra_seeds": {
+  "a2": false,
+  "a6": true,
+  "sd_metric": 0.0032260371131075834,
+  "sd_ext": 6.491307895124093
+ }
+}

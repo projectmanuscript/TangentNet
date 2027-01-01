@@ -1,0 +1,29 @@
+{
+ "per_class": {
+  "AMD": {
+   "ambiguous_share": 0.0524,
+   "crossings": 14.1267,
+   "bifurcations": 53.38,
+   "median_radius": 2.5651
+  },
+  "DR": {
+   "ambiguous_share": 0.0618,
+   "crossings": 12.1733,
+   "bifurcations": 45.6067,
+   "median_radius": 2.7476
+  },
+  "glaucoma": {
+   "ambiguous_share": 0.0606,
+   "crossings": 13.5533,
+   "bifurcations": 47.46,
+   "median_radius": 2.6935
+  },
+  "normal": {
+   "ambiguous_share": 0.0333,
+   "crossings": 17.9733,
+   "bifurcations": 65.2133,
+   "median_radius": 2.5876
+  }
+ },
+ "check_ambiguous_under_10pct": true
+}

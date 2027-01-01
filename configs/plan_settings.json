@@ -1,0 +1,4 @@
+{
+ "gate3_a6_extension_ratio": 1.20,
+ "note": "Written before training (plan section 5, Gate 3): A6's extension length must exceed A5's by this factor (20 %, the plan's suggestion). Change it only before B1 seed 0 starts, and log the change in DECISIONS.md."
+}

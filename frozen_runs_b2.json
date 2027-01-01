@@ -1,0 +1,203 @@
+{
+ "runs": [
+  {
+   "run": "b2_s0",
+   "checkpoint": "runs/b2_s0/best.pt",
+   "checkpoint_sha": "6f1fc15f1fdacb60",
+   "threshold": 0.69,
+   "config": {
+    "cache": "cache/fives",
+    "split": "configs/split_fives.json",
+    "out": "runs/b2_s0",
+    "mode": "mask",
+    "prop": "none",
+    "two_sided": 1,
+    "radius_adaptive": 1,
+    "K": 12,
+    "iters_prop": 2,
+    "kappa": 4.0,
+    "l_min": 12.0,
+    "lam_o": 0.5,
+    "lam_r": 0.5,
+    "pos_w": 1.0,
+    "lam_sk": 0.0,
+    "lam_cl": 0.5,
+    "backbone": "unet34",
+    "pretrained": 1,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 8,
+    "accum": 1,
+    "patch": 384,
+    "lr": 0.0005,
+    "wd": 0.0001,
+    "warmup": 1000,
+    "clip": 1.0,
+    "val_every": 2000,
+    "infer": "whole",
+    "val_both_modes": false,
+    "amp": 1,
+    "workers": 16,
+    "resume": true,
+    "stop_at": 0,
+    "log_every": 50,
+    "max_val": 0,
+    "device": "cuda"
+   },
+   "best": {
+    "score": 0.9317647642773118,
+    "it": 18000,
+    "F1": 0.9248414848187366,
+    "clDice": 0.938688043735887
+   }
+  },
+  {
+   "run": "b2_s1",
+   "checkpoint": "runs/b2_s1/best.pt",
+   "checkpoint_sha": "f8af9ebdd73dc588",
+   "threshold": 0.71,
+   "config": {
+    "cache": "cache/fives",
+    "split": "configs/split_fives.json",
+    "out": "runs/b2_s1",
+    "mode": "mask",
+    "prop": "none",
+    "two_sided": 1,
+    "radius_adaptive": 1,
+    "K": 12,
+    "iters_prop": 2,
+    "kappa": 4.0,
+    "l_min": 12.0,
+    "lam_o": 0.5,
+    "lam_r": 0.5,
+    "pos_w": 1.0,
+    "lam_sk": 0.0,
+    "lam_cl": 0.5,
+    "backbone": "unet34",
+    "pretrained": 1,
+    "seed": 1,
+    "iters": 20000,
+    "batch": 8,
+    "accum": 1,
+    "patch": 384,
+    "lr": 0.0005,
+    "wd": 0.0001,
+    "warmup": 1000,
+    "clip": 1.0,
+    "val_every": 2000,
+    "infer": "whole",
+    "val_both_modes": false,
+    "amp": 1,
+    "workers": 16,
+    "resume": true,
+    "stop_at": 0,
+    "log_every": 50,
+    "max_val": 0,
+    "device": "cuda"
+   },
+   "best": {
+    "score": 0.9320343531875113,
+    "it": 20000,
+    "F1": 0.9246635817935689,
+    "clDice": 0.9394051245814538
+   }
+  },
+  {
+   "run": "b2_s2",
+   "checkpoint": "runs/b2_s2/best.pt",
+   "checkpoint_sha": "6b97cc861daadb50",
+   "threshold": 0.69,
+   "config": {
+    "cache": "cache/fives",
+    "split": "configs/split_fives.json",
+    "out": "runs/b2_s2",
+    "mode": "mask",
+    "prop": "none",
+    "two_sided": 1,
+    "radius_adaptive": 1,
+    "K": 12,
+    "iters_prop": 2,
+    "kappa": 4.0,
+    "l_min": 12.0,
+    "lam_o": 0.5,
+    "lam_r": 0.5,
+    "pos_w": 1.0,
+    "lam_sk": 0.0,
+    "lam_cl": 0.5,
+    "backbone": "unet34",
+    "pretrained": 1,
+    "seed": 2,
+    "iters": 20000,
+    "batch": 8,
+    "accum": 1,
+    "patch": 384,
+    "lr": 0.0005,
+    "wd": 0.0001,
+    "warmup": 1000,
+    "clip": 1.0,
+    "val_every": 2000,
+    "infer": "whole",
+    "val_both_modes": false,
+    "amp": 1,
+    "workers": 16,
+    "resume": true,
+    "stop_at": 0,
+    "log_every": 50,
+    "max_val": 0,
+    "device": "cuda"
+   },
+   "best": {
+    "score": 0.9320996169953075,
+    "it": 20000,
+    "F1": 0.9249378521492668,
+    "clDice": 0.9392613818413483
+   }
+  }
+ ],
+ "inference_mode": "whole",
+ "decisions": {
+  "gate2": {
+   "F1": 0.9280128927498514,
+   "verdict": "continue"
+  },
+  "infer_mode": {
+   "mode": "whole",
+   "dF1_points": 0.009320881386776225,
+   "dclDice_points": 0.0167154590475449
+  },
+  "short_training": {
+   "iters": 20000,
+   "dF1": 0.6208408991213887,
+   "dclDice": 0.4165259097277163
+  },
+  "gate3": {
+   "pass_": false,
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": true,
+   "metric": "betti0_err",
+   "a6_ratio": 1.2
+  },
+  "gate3_fallback": {
+   "pass_": false,
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": true,
+   "metric": "betti0_err",
+   "a6_ratio": 1.2,
+   "replace": false
+  },
+  "a11": {
+   "run": true
+  },
+  "extra_seeds": {
+   "a2": false,
+   "a6": true,
+   "sd_metric": 0.0032260371131075834,
+   "sd_ext": 6.491307895124093
+  }
+ },
+ "eval_code_sha": "d53b1a0723f05724"
+}

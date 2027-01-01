@@ -1,0 +1,17 @@
+# Main packages with the versions used (Python 3.10). Full environment: requirements-lock.txt.
+# pymupdf is only needed for the method figure export (scripts/method_figure.py --pdf).
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+segmentation_models_pytorch==0.6.0
+timm==1.0.31
+numpy==2.2.6
+scipy==1.15.3
+scikit-image==0.25.2
+skan==0.13.1
+opencv-python==5.1.0.95
+pandas==2.3.3
+matplotlib==3.10.9
+pillow==12.3.0
+pytest==9.2.0
+pymupdf==2.2
